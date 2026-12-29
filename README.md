@@ -48,8 +48,8 @@ can toggle between them live.
 - **Infinite at bounded cost.** Per-layer spawners pool and recycle buildings as the camera
   moves; memory stays flat.
 - **Schema-driven panel.** The floating control panel is generated from the config schema (built
-  with [`@marianmeres/vanilla`](https://jsr.io/@marianmeres/vanilla) +
-  [`@marianmeres/design-tokens`](https://jsr.io/@marianmeres/design-tokens)). Add a knob with a
+  with [`@marianmeres/vanilla`](https://github.com/marianmeres/vanilla) +
+  [`@marianmeres/design-tokens`](https://github.com/marianmeres/design-tokens)). Add a knob with a
   one-line schema edit.
 
 ## What kind of thing is it?
